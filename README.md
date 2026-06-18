@@ -29,9 +29,9 @@ Before going live, replace every placeholder below:
 | Item | File(s) | What to replace |
 |------|---------|-----------------|
 | **Real domain** | All `index.html` files, `sitemap.xml`, `robots.txt` | Already set to `https://sunlee334.github.io` — confirm DNS points here |
-| **Real App Store ID** | All `index.html` files (badge links) | Replace `id000000000` with the real numeric App Store ID (e.g. `id1234567890`) |
+| **Real App Store ID** | All `index.html` files (badge links) | ✅ DONE — set to `id6781726468` |
 | **Release SHA-256 fingerprint** | `.well-known/assetlinks.json` | Replace `REPLACE_WITH_RELEASE_SHA256_FINGERPRINT` with the actual fingerprint from your release keystore. Run: `keytool -list -v -keystore release.jks` and copy the SHA-256 value (colon-separated hex). |
-| **Apple Team ID** | `.well-known/apple-app-site-association` | Replace `TEAMID` with your 10-character Apple Developer Team ID (found at developer.apple.com → Membership) |
+| **Apple Team ID** | `.well-known/apple-app-site-association` | ✅ DONE — set to `Q3BCGQVZJ4` |
 | **OG image** | All `index.html` files | Upload `og-image.png` (1200×630 px) to the root and verify the URL resolves |
 | **AdMob publisher ID** | `app-ads.txt` | ✅ DONE — set to `pub-5570803188177744`. Remaining: host this file at the domain root and set each app's store listing "Developer website" to this domain so AdMob can crawl it |
 | **Privacy policy "Last updated" date** | `landing/privacy/index.html`, `landing/privacy/ko/index.html` | Replace `June 18, 2026` with the actual publication date (e.g. `June 15, 2026`) |

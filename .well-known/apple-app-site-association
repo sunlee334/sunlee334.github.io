@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["TEAMID.com.stockhoroscope.stockHoroscope"],
+        "appIDs": ["Q3BCGQVZJ4.com.stockhoroscope.stockHoroscope"],
         "components": [
           {
             "/": "*"
