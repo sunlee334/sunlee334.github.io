@@ -1,0 +1,5 @@
+# app-ads.txt — AdMob publisher authorization
+# Host this at the domain ROOT (https://<your-domain>/app-ads.txt) and set the
+# app's store listing "Developer website" to that same domain so AdMob can crawl
+# it (verifies within ~24h in AdMob → app-ads.txt status).
+google.com, pub-5570803188177744, DIRECT, f08c47fec0942fa0

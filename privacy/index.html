@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Stock Horoscope</title>
+  <meta name="description" content="Privacy Policy for Stock Horoscope — how your data is stored on-device and how Google AdMob collects ad data.">
+  <link rel="canonical" href="https://sunlee334.github.io/privacy/">
+
+  <style>
+    /* ── Design tokens ── */
+    :root {
+      --bg-night: #0E0B16;
+      --bg-surface: #171327;
+      --bg-paper: #EFE6CB;
+      --ink-paper: #2A2620;
+      --seal-cinnabar: #C5362B;
+      --gold-leaf: #C9A227;
+      --text-primary: #F4F1FF;
+      --text-muted: rgba(244,241,255,.55);
+      --text-faint: rgba(244,241,255,.38);
+      --cosmic-violet: #7C3AED;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-night);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ── Stars background ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 15% 20%, rgba(244,241,255,.6) 0%, transparent 100%),
+        radial-gradient(1px 1px at 42% 8%, rgba(201,162,39,.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 73% 35%, rgba(244,241,255,.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 88% 12%, rgba(244,241,255,.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 6% 62%, rgba(201,162,39,.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 55% 78%, rgba(244,241,255,.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 91% 70%, rgba(244,241,255,.5) 0%, transparent 100%),
+        radial-gradient(2px 2px at 30% 50%, rgba(124,58,237,.4) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ── Header ── */
+    header {
+      text-align: center;
+      padding: 48px 20px 32px;
+    }
+
+    .seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 3px double var(--seal-cinnabar);
+      color: var(--seal-cinnabar);
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      box-shadow: 0 0 20px rgba(197,54,43,.3);
+    }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    h1 .gold { color: var(--gold-leaf); }
+
+    .subtitle {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+      color: var(--text-faint);
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Back link ── */
+    .back-link {
+      display: inline-block;
+      margin-bottom: 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .back-link:hover { color: var(--gold-leaf); }
+
+    /* ── Policy content ── */
+    .policy {
+      background: var(--bg-surface);
+      border: 1px solid rgba(201,162,39,.2);
+      border-radius: 12px;
+      padding: 40px 36px;
+      margin-bottom: 48px;
+    }
+
+    .policy h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 18px;
+      color: var(--gold-leaf);
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(201,162,39,.2);
+    }
+
+    .policy h2:first-child { margin-top: 0; }
+
+    .policy p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+
+    .policy ul {
+      list-style: none;
+      margin: 0 0 12px 0;
+      padding: 0;
+    }
+
+    .policy ul li {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      padding: 3px 0 3px 18px;
+      position: relative;
+    }
+
+    .policy ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--seal-cinnabar);
+    }
+
+    .policy a {
+      color: var(--gold-leaf);
+      text-decoration: none;
+    }
+    .policy a:hover { text-decoration: underline; }
+
+    .policy strong { color: var(--text-primary); }
+
+    .policy .mono {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+      color: var(--gold-leaf);
+    }
+
+    /* ── Disclaimer box ── */
+    .disclaimer-box {
+      background: rgba(197,54,43,.08);
+      border: 1px solid rgba(197,54,43,.3);
+      border-left: 4px solid var(--seal-cinnabar);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+
+    .disclaimer-box p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    /* ── Disclaimer section ── */
+    .disclaimer-section {
+      background: var(--bg-surface);
+      border-top: 1px solid rgba(201,162,39,.2);
+      padding: 32px 20px;
+      text-align: center;
+    }
+
+    .disclaimer-icon { font-size: 20px; margin-bottom: 8px; }
+    .disclaimer-text {
+      font-size: 12px;
+      color: var(--text-faint);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    .disclaimer-text strong { color: var(--text-muted); }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--bg-night);
+      padding: 20px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-faint);
+      border-top: 1px solid rgba(244,241,255,.05);
+    }
+
+    footer a { color: var(--text-faint); text-decoration: none; }
+    footer a:hover { color: var(--text-muted); }
+
+    @media (max-width: 600px) {
+      .policy { padding: 28px 20px; }
+      header { padding: 32px 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="seal">READ</div>
+      <h1>Stock <span class="gold">Horoscope</span></h1>
+      <p class="subtitle">Privacy Policy</p>
+    </header>
+
+    <p style="text-align:center; margin-bottom:24px;">
+      <a class="back-link" href="/">&#8592; Back to sunlee334.github.io</a>
+      &nbsp;&nbsp;
+      <a class="back-link" href="/privacy/ko/">한국어</a>
+    </p>
+
+    <div class="policy">
+
+      <p><strong>Last updated: June 18, 2026</strong></p>
+      <p>Contact: <a href="mailto:aicharhub0601@gmail.com">aicharhub0601@gmail.com</a></p>
+
+      <div class="disclaimer-box">
+        <p><strong>For entertainment only &mdash; not financial advice.</strong> Stock Horoscope is a comedy app. Nothing in this app or on this site constitutes investment advice, financial guidance, or a prediction of any kind.</p>
+      </div>
+
+      <h2>1. Who We Are</h2>
+      <p>Stock Horoscope is a free mobile entertainment app available on Google Play and the Apple App Store. This Privacy Policy explains what information is stored on your device, what third-party services collect when you use the app, and your choices.</p>
+
+      <h2>2. Data Stored On Your Device Only</h2>
+      <p>Stock Horoscope <strong>does not operate any server, does not create user accounts, and does not transmit any personal information to us.</strong> All app data is stored exclusively on your device using standard local storage (Flutter shared_preferences) and never leaves it.</p>
+      <p>The following data may be saved locally on your device:</p>
+      <ul>
+        <li><strong>Display name</strong> — the name or nickname you choose to enter</li>
+        <li><strong>Birth date</strong> (year, month, day) — used for Four Pillars (Saju) mode readings</li>
+        <li><strong>Portfolio tickers</strong> — the stock ticker symbols you add to your holdings list</li>
+        <li><strong>Investor style preference</strong> — the trading personality you select</li>
+        <li><strong>Reading history</strong> — past fortune results stored for your reference</li>
+      </ul>
+      <p>This data is used solely to generate your on-device fortunes. It is never uploaded, synced, or shared with us or any third party (other than as described in Section 3 for ads). Deleting the app removes all locally stored data.</p>
+
+      <h2>3. Google AdMob (Third-Party Advertising)</h2>
+      <p>The app is free and supported by ads served by <strong>Google AdMob</strong>, a third-party advertising SDK. When ads are displayed, AdMob may collect the following information <em>directly from your device</em>:</p>
+      <ul>
+        <li><strong>Advertising identifier</strong> — the IDFA (iOS) or AAID (Android) on your device, used to serve and measure ads</li>
+        <li><strong>IP address</strong> — used for general location inference and fraud prevention</li>
+        <li><strong>Device information</strong> — device model, OS version, screen size, language, and time zone</li>
+        <li><strong>Ad interaction data</strong> — whether you viewed or tapped an ad</li>
+      </ul>
+      <p>AdMob uses this data to serve relevant advertisements and measure ad performance. We do not receive or store this data ourselves.</p>
+      <p>For full details on how Google collects and uses data through AdMob, see Google&rsquo;s advertising privacy policy:<br>
+        <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">https://policies.google.com/technologies/ads</a>
+      </p>
+      <p><strong>Opt out / reset your advertising ID:</strong></p>
+      <ul>
+        <li><strong>Android:</strong> Settings &rarr; Google &rarr; Ads &rarr; Reset advertising ID, or opt out of personalized ads</li>
+        <li><strong>iOS:</strong> Settings &rarr; Privacy &amp; Security &rarr; Apple Advertising &rarr; Personalized Ads (toggle off)</li>
+      </ul>
+
+      <h2>4. iOS App Tracking Transparency</h2>
+      <p>On iOS 14.5 and later, Apple requires apps to request permission before accessing your device&rsquo;s IDFA for cross-app tracking purposes. Stock Horoscope does <strong>not</strong> request tracking permission and serves only <strong>non-personalized</strong> ads. If a future version asks for tracking permission, denying it will simply continue to show non-personalized ads and will not affect any app functionality.</p>
+
+      <h2>5. No Sale of Personal Data</h2>
+      <p>We do not sell, rent, or trade any personal data to third parties. The on-device data described in Section 2 never reaches us. The advertising data described in Section 3 is governed by Google&rsquo;s own policies.</p>
+
+      <h2>6. Children</h2>
+      <p>Stock Horoscope is <strong>not directed to children under the age of 13</strong> (or under 16 in the EU/EEA/UK). We do not knowingly collect personal information from children. The app is an entertainment product for general adult audiences and contains stock-market humor. If you believe a child has provided personal information through this app, please contact us at <a href="mailto:aicharhub0601@gmail.com">aicharhub0601@gmail.com</a>.</p>
+
+      <h2>7. GDPR — EU / EEA / UK Users</h2>
+      <p>If you are located in the European Union, European Economic Area, or United Kingdom, you have rights under the General Data Protection Regulation (GDPR) or UK GDPR, including the right to access, correct, or erase personal data.</p>
+      <p>Because we do not collect or store any personal data on our servers, the only data subject to GDPR that touches a third party is AdMob ad data. Google acts as an independent data controller for that data. You may manage your ad personalization consent through Google&rsquo;s <a href="https://adssettings.google.com/" rel="noopener noreferrer" target="_blank">Ad Settings</a> or by resetting/opting out of your advertising ID as described in Section 3.</p>
+      <p>For questions about your rights, contact us at <a href="mailto:aicharhub0601@gmail.com">aicharhub0601@gmail.com</a>.</p>
+
+      <h2>8. CCPA — California Users</h2>
+      <p>If you are a California resident, the California Consumer Privacy Act (CCPA) gives you rights regarding personal information, including the right to know what information is collected and the right to opt out of the sale of personal information.</p>
+      <p>We <strong>do not sell personal information</strong>. On-device data never reaches us. If you wish to opt out of personalized advertising served by AdMob, follow the steps in Section 3 to reset or limit your advertising ID.</p>
+
+      <h2>9. Data Retention</h2>
+      <p>On-device data is retained until you delete the app or clear its data in your device settings. We retain no data on our end because no data is transmitted to us.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. The &ldquo;Last updated&rdquo; date at the top of this page will reflect any changes. Continued use of the app after changes are posted constitutes acceptance of the updated policy.</p>
+
+      <h2>11. Contact</h2>
+      <p>Questions or concerns about this Privacy Policy?<br>
+        Email: <a href="mailto:aicharhub0601@gmail.com">aicharhub0601@gmail.com</a>
+      </p>
+
+    </div>
+  </div>
+
+  <!-- Disclaimer -->
+  <div class="disclaimer-section" role="note">
+    <div class="disclaimer-icon">&#9432;</div>
+    <p class="disclaimer-text">
+      <strong>For entertainment only &mdash; not financial advice.</strong>
+      Stock Horoscope is a comedy app. Fortunes are randomly generated and carry zero predictive value.
+      Do not make investment decisions based on anything this app says.
+    </p>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Stock Horoscope &nbsp;|&nbsp;
+        <a href="https://sunlee334.github.io/">sunlee334.github.io</a>
+        &nbsp;|&nbsp; <a href="/privacy/">Privacy Policy</a>
+        &nbsp;|&nbsp; For entertainment only &mdash; not financial advice.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

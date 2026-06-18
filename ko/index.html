@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주식 별자리 — 매일 받는 종목 운세. 맞을 리가 없지만.</title>
+  <meta name="description" content="매일 받는 종목 운세. 맞을 리가 없지만. 우주의 오라클이 당신의 포트폴리오 에너지를 읽어드립니다 — 오직 오락 목적, 금융 조언 아님.">
+  <link rel="canonical" href="https://sunlee334.github.io/ko/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sunlee334.github.io/ko/">
+  <meta property="og:title" content="주식 별자리 — 매일 받는 종목 운세. 맞을 리가 없지만.">
+  <meta property="og:description" content="매일 받는 종목 운세. 맞을 리가 없지만. 우주의 오라클이 당신의 포트폴리오 에너지를 읽어드립니다 — 오직 오락 목적, 금융 조언 아님.">
+  <meta property="og:image" content="https://sunlee334.github.io/og-image.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="주식 별자리">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="주식 별자리 — 매일 받는 종목 운세. 맞을 리가 없지만.">
+  <meta name="twitter:description" content="매일 받는 종목 운세. 맞을 리가 없지만. 우주의 오라클이 당신의 포트폴리오 에너지를 읽어드립니다 — 오직 오락 목적, 금융 조언 아님.">
+  <meta name="twitter:image" content="https://sunlee334.github.io/og-image.png">
+
+  <!-- hreflang alternates -->
+  <link rel="alternate" hreflang="x-default" href="https://sunlee334.github.io/">
+  <link rel="alternate" hreflang="en" href="https://sunlee334.github.io/">
+  <link rel="alternate" hreflang="ko" href="https://sunlee334.github.io/ko/">
+  <link rel="alternate" hreflang="ja" href="https://sunlee334.github.io/ja/">
+  <link rel="alternate" hreflang="zh" href="https://sunlee334.github.io/zh/">
+  <link rel="alternate" hreflang="es" href="https://sunlee334.github.io/es/">
+  <link rel="alternate" hreflang="fr" href="https://sunlee334.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://sunlee334.github.io/de/">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "주식 별자리",
+    "description": "매일 받는 종목 운세. 맞을 리가 없지만. 오직 오락 목적 — 금융 조언 아님.",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "ANDROID, iOS",
+    "url": "https://sunlee334.github.io/ko/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-night: #0E0B16;
+      --bg-surface: #171327;
+      --bg-paper: #EFE6CB;
+      --ink-paper: #2A2620;
+      --seal-cinnabar: #C5362B;
+      --gold-leaf: #C9A227;
+      --text-primary: #F4F1FF;
+      --text-muted: rgba(244,241,255,.55);
+      --text-faint: rgba(244,241,255,.38);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-night);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 15% 20%, rgba(244,241,255,.6) 0%, transparent 100%),
+        radial-gradient(1px 1px at 42% 8%, rgba(201,162,39,.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 73% 35%, rgba(244,241,255,.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 88% 12%, rgba(244,241,255,.5) 0%, transparent 100%),
+        radial-gradient(2px 2px at 30% 50%, rgba(124,58,237,.4) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .container { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    header { text-align: center; padding: 64px 20px 48px; }
+    .seal {
+      display: inline-flex;
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      border: 3px double var(--seal-cinnabar);
+      color: var(--seal-cinnabar);
+      font-family: Georgia, serif;
+      font-size: 11px; font-weight: bold; letter-spacing: 2px;
+      align-items: center; justify-content: center;
+      text-transform: uppercase; margin-bottom: 24px;
+      box-shadow: 0 0 20px rgba(197,54,43,.3);
+    }
+    h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(32px,6vw,52px); font-weight: 700; line-height: 1.15; margin-bottom: 16px; }
+    h1 .gold { color: var(--gold-leaf); }
+    .tagline { font-family: 'Courier New', Courier, monospace; font-size: clamp(14px,2.5vw,18px); color: var(--text-muted); letter-spacing: 0.5px; margin-bottom: 40px; }
+    .store-badges { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-bottom: 16px; }
+    .badge-link {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--bg-surface); border: 1px solid var(--gold-leaf);
+      border-radius: 12px; padding: 12px 24px;
+      text-decoration: none; color: var(--text-primary);
+      font-size: 14px; font-weight: 500; min-width: 180px; justify-content: center;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .badge-link:hover { border-color: var(--seal-cinnabar); box-shadow: 0 0 16px rgba(197,54,43,.25); }
+    .badge-link .icon { font-size: 24px; }
+    .badge-link .label { display: flex; flex-direction: column; line-height: 1.2; }
+    .badge-link .label small { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+    .badge-link .label strong { font-size: 15px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 20px; padding: 48px 0; }
+    .feature-card {
+      background: var(--bg-surface); border: 1px solid rgba(201,162,39,.25);
+      border-left: 4px solid var(--gold-leaf); border-radius: 12px; padding: 24px;
+    }
+    .feature-card .emoji { font-size: 28px; margin-bottom: 12px; display: block; }
+    .feature-card h3 { font-family: Georgia, serif; font-size: 17px; margin-bottom: 8px; }
+    .feature-card p { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+    .feature-card .ticker { font-family: 'Courier New', Courier, monospace; color: var(--gold-leaf); }
+    .receipt-preview {
+      background: var(--bg-paper); color: var(--ink-paper);
+      border-radius: 12px; padding: 28px 24px; margin: 0 auto 48px;
+      max-width: 420px; position: relative; box-shadow: 0 8px 40px rgba(0,0,0,.5);
+    }
+    .receipt-preview::before, .receipt-preview::after {
+      content: ''; display: block; height: 10px;
+      background-image: repeating-linear-gradient(90deg, transparent 0px, transparent 9px, var(--bg-night) 9px, var(--bg-night) 12px);
+      margin: 0 -24px;
+    }
+    .receipt-preview::before { margin-top: -28px; border-radius: 12px 12px 0 0; }
+    .receipt-preview::after  { margin-bottom: -28px; border-radius: 0 0 12px 12px; }
+    .receipt-inner { padding: 8px 0; }
+    .receipt-header { text-align: center; font-family: Georgia, serif; border-bottom: 1px dashed rgba(42,38,32,.3); padding-bottom: 12px; margin-bottom: 12px; }
+    .receipt-header .title { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--seal-cinnabar); }
+    .receipt-header .ticker-name { font-family: 'Courier New', Courier, monospace; font-size: 22px; font-weight: bold; margin: 4px 0; }
+    .receipt-row { display: flex; justify-content: space-between; font-family: 'Courier New', Courier, monospace; font-size: 13px; padding: 4px 0; }
+    .receipt-row .val { font-weight: bold; }
+    .receipt-row .grade-blessed { color: var(--seal-cinnabar); }
+    .receipt-oracle { font-family: Georgia, serif; font-size: 14px; font-style: italic; text-align: center; padding: 12px 0; border-top: 1px dashed rgba(42,38,32,.3); margin-top: 10px; }
+    .receipt-seal {
+      position: absolute; top: 20px; right: 20px;
+      width: 48px; height: 48px; border-radius: 50%;
+      border: 2.5px double var(--seal-cinnabar); color: var(--seal-cinnabar);
+      font-size: 9px; font-weight: bold; letter-spacing: 1.5px;
+      display: flex; align-items: center; justify-content: center;
+      text-transform: uppercase; opacity: .85; transform: rotate(-12deg);
+    }
+    .section-title { text-align: center; font-family: Georgia, serif; font-size: 24px; color: var(--gold-leaf); margin-bottom: 32px; }
+    .section-title::before { content: attr(data-numeral); font-size: 11px; letter-spacing: 3px; color: var(--text-faint); display: block; text-transform: uppercase; margin-bottom: 4px; }
+    .locale-nav { text-align: center; padding: 12px 0 8px; font-size: 13px; color: var(--text-faint); }
+    .locale-nav a { color: var(--text-muted); text-decoration: none; margin: 0 6px; }
+    .locale-nav a:hover { color: var(--gold-leaf); }
+    .locale-nav a.active { color: var(--gold-leaf); font-weight: bold; }
+    .disclaimer-section { background: var(--bg-surface); border-top: 1px solid rgba(201,162,39,.2); padding: 32px 20px; text-align: center; }
+    .disclaimer-icon { font-size: 20px; margin-bottom: 8px; }
+    .disclaimer-text { font-size: 12px; color: var(--text-faint); max-width: 600px; margin: 0 auto; line-height: 1.6; }
+    .disclaimer-text strong { color: var(--text-muted); }
+    footer { background: var(--bg-night); padding: 20px; text-align: center; font-size: 12px; color: var(--text-faint); border-top: 1px solid rgba(244,241,255,.05); }
+    footer a { color: var(--text-faint); text-decoration: none; }
+    footer a:hover { color: var(--text-muted); }
+    @media (max-width: 500px) { header { padding: 40px 20px 32px; } .features { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <div class="locale-nav">
+    <a href="/">EN</a>
+    <a href="/ko/" class="active">한국어</a>
+    <a href="/ja/">日本語</a>
+    <a href="/zh/">中文</a>
+    <a href="/es/">Español</a>
+    <a href="/fr/">Français</a>
+    <a href="/de/">Deutsch</a>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="seal">READ</div>
+      <h1>주식 <span class="gold">별자리</span></h1>
+      <p class="tagline">매일 받는 종목 운세. 맞을 리가 없지만.</p>
+
+      <div class="store-badges">
+        <a class="badge-link"
+           href="https://play.google.com/store/apps/details?id=com.stockhoroscope.stock_horoscope"
+           rel="noopener noreferrer"
+           aria-label="Google Play에서 주식 별자리 다운로드">
+          <span class="icon">&#9654;</span>
+          <span class="label"><small>다운로드</small><strong>Google Play</strong></span>
+        </a>
+        <a class="badge-link"
+           href="https://apps.apple.com/app/stock-horoscope/id000000000"
+           rel="noopener noreferrer"
+           aria-label="App Store에서 주식 별자리 다운로드">
+          <span class="icon">&#63743;</span>
+          <span class="label"><small>다운로드</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </header>
+
+    <div class="receipt-preview" role="img" aria-label="$TSLA 종목 운세 샘플 — 축복 등급">
+      <div class="receipt-seal">READ</div>
+      <div class="receipt-inner">
+        <div class="receipt-header">
+          <div class="title">우주 점괘</div>
+          <div class="ticker-name">$TSLA</div>
+        </div>
+        <div class="receipt-row"><span>원소</span><span class="val">🔥 화(火)</span></div>
+        <div class="receipt-row"><span>에너지</span><span class="val">███░░ 72%</span></div>
+        <div class="receipt-row"><span>등급</span><span class="val grade-blessed">&#9733; 대길</span></div>
+        <div class="receipt-row"><span>행운의 숫자</span><span class="val">7</span></div>
+        <div class="receipt-oracle">
+          "촛불이 말했습니다. 당신의 물량은 상승할 것입니다 — 아니면 말든가요.
+          우주도 사실 헷갈립니다."
+        </div>
+      </div>
+    </div>
+
+    <section aria-labelledby="features-heading">
+      <h2 class="section-title" data-numeral="I" id="features-heading">당신을 기다리는 것들</h2>
+      <div class="features">
+        <div class="feature-card">
+          <span class="emoji">&#127384;</span>
+          <h3>일일 종목 운세</h3>
+          <p>어떤 티커든 입력하세요 — <span class="ticker">$AAPL</span>, <span class="ticker">$GME</span>, <span class="ticker">$DOGE</span> — 우주의 등급, 원소 궁합, 신탁을 받아보세요. 매 거래일 갱신.</p>
+        </div>
+        <div class="feature-card">
+          <span class="emoji">&#128293;</span>
+          <h3>내 물량 디스하기</h3>
+          <p>전체 포트폴리오를 입력하고 우주가 순서대로 당신의 보유 종목을 디스하게 하세요. 다이아몬드 손이든 종이 손이든 — 오라클은 모두를 공평하게 심판합니다.</p>
+        </div>
+        <div class="feature-card">
+          <span class="emoji">&#9728;</span>
+          <h3>사주 모드</h3>
+          <p>생년월일을 입력해 타고난 원소 운세를 받아보세요. 그리고 내 우주적 DNA가 보유 종목과 얼마나 맞는지 확인하세요. 시장은 혼돈 — 이제 최소한 <em>신비로운</em> 혼돈입니다.</p>
+        </div>
+        <div class="feature-card">
+          <span class="emoji">&#128247;</span>
+          <h3>공유 가능한 운세 카드</h3>
+          <p>모든 운세는 부적 영수증 카드를 생성합니다 — 주홍 인장을 찍고 단톡방에 공유하세요. "투자 조언 아님" 면책 조항은 당연히 포함.</p>
+        </div>
+      </div>
+    </section>
+
+    <div style="text-align:center; padding: 8px 0 64px;">
+      <div class="store-badges">
+        <a class="badge-link"
+           href="https://play.google.com/store/apps/details?id=com.stockhoroscope.stock_horoscope"
+           rel="noopener noreferrer"
+           aria-label="Google Play에서 주식 별자리 다운로드">
+          <span class="icon">&#9654;</span>
+          <span class="label"><small>다운로드</small><strong>Google Play</strong></span>
+        </a>
+        <a class="badge-link"
+           href="https://apps.apple.com/app/stock-horoscope/id000000000"
+           rel="noopener noreferrer"
+           aria-label="App Store에서 주식 별자리 다운로드">
+          <span class="icon">&#63743;</span>
+          <span class="label"><small>다운로드</small><strong>App Store</strong></span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="disclaimer-section" role="note">
+    <div class="disclaimer-icon">&#9432;</div>
+    <p class="disclaimer-text">
+      <strong>오직 오락 목적 — 금융 조언 아님.</strong>
+      주식 별자리는 코미디 앱입니다. 운세는 무작위로 생성되며 예측 가치가 전혀 없습니다.
+      이 앱의 내용을 바탕으로 투자 결정을 내리지 마세요. 과거의 우주적 기운은 미래 수익을 보장하지 않습니다.
+      우주는 등록된 투자 자문사가 아닙니다.
+    </p>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Stock Horoscope &nbsp;|&nbsp;
+        <a href="https://sunlee334.github.io/">sunlee334.github.io</a>
+        &nbsp;|&nbsp; <a href="/privacy/ko/">개인정보처리방침</a>
+        &nbsp;|&nbsp; 오직 오락 목적 &mdash; 금융 조언 아님.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
